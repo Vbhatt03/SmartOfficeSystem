@@ -1,0 +1,16 @@
+=== Activity Log Initialized ===
+[2025-11-08 20:07:33] System initialized with 3 users, 7 devices, 2 rooms
+[2025-11-08 20:07:49] Failed login attempt for user: admin
+[2025-11-08 20:08:09] User john logged in successfully
+[2025-11-08 20:08:21] Device control error: You don't have permission to control Office AC
+[2025-11-08 20:08:29] Device control error: You don't have permission to control Conference Room AC
+[2025-11-08 20:08:40] Device control error: You don't have permission to control Conference Room Light
+[2025-11-08 20:08:48] Room booked by john: ROOM001
+[2025-11-08 20:08:59] Employee john checked in via RFID
+[2025-11-08 20:09:04] Employee john checked in via Facial
+[2025-11-08 20:09:10] Employee john checked out via RFID
+[2025-11-08 20:09:14] Employee john checked out via Facial
+[2025-11-08 20:10:02] User john logged in successfully
+[2025-11-08 20:10:04] Device control error: You don't have permission to control Office AC
+[2025-11-08 20:13:46] Device control error: You don't have permission to control Office Light
+[2025-11-08 20:14:06] Device control error: You don't have permission to control Conference Room Light
